@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>MANI 247 | Virtual Coins</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">M</span><span>MANI <b>247</b><small>VIRTUAL CLUB</small></span></a>
+    <span class="demo-tag">VIRTUAL COINS · DEMO</span>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">WELCOME TO THE CLUB</div>
+      <h1>PLAY SMART.<br><span>STAY GOLD.</span></h1>
+      <p>A clean, modern home for your virtual coin balance.</p>
+      <div class="gold-line"></div>
+    </section>
+
+    <section class="panel" id="authPanel">
+      <div class="panel-heading">
+        <div><div class="eyebrow">MEMBER ACCESS</div><h2 id="formTitle">Create your account</h2></div>
+        <span class="lock">✦</span>
+      </div>
+      <form id="authForm">
+        <label for="username">Username</label>
+        <input id="username" name="username" minlength="3" maxlength="20" placeholder="Choose a username" required autocomplete="username">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" minlength="4" placeholder="Choose a password" required autocomplete="new-password">
+        <button class="gold-button" type="submit" id="submitBtn">CREATE ACCOUNT <span>→</span></button>
+      </form>
+      <p class="switch-copy"><span id="switchText">Already a member?</span> <button id="switchMode" class="text-button" type="button">Log in</button></p>
+      <p class="fine-print">Demo only: account details and coins are saved in this browser, not on a secure server.</p>
+      <p class="error" id="authError" role="alert"></p>
+    </section>
+
+    <section class="panel dashboard hidden" id="dashboard">
+      <div class="panel-heading">
+        <div><div class="eyebrow">YOUR DASHBOARD</div><h2>Welcome, <span id="memberName">Member</span></h2></div>
+        <button id="logoutBtn" class="outline-button" type="button">Log out</button>
+      </div>
+      <div class="balance-card">
+        <div class="eyebrow">YOUR VIRTUAL BALANCE</div>
+        <div class="coin-number"><span>✦</span> <strong id="coinBalance">10</strong></div>
+        <div class="balance-foot">MANI 247 COINS</div>
+      </div>
+      <div class="notice"><span>✦</span><p><b>Welcome bonus credited!</b><br>10 virtual coins are added to each new demo account.</p></div>
+      <p class="fine-print">Coins have no cash value. They cannot be purchased, wagered, transferred, or redeemed.</p>
+    </section>
+
+    <footer>© 2026 MANI 247 · VIRTUAL COINS DEMO</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
